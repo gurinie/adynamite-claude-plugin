@@ -7,10 +7,10 @@ Use Adynamite's connected MCP tools. Confirm permissions with `whoami` using its
 
 Call `list_workspace_sources` before provider analysis. Use its connection, capability, and permission state to choose supported tools. Use Google Ads resource and field discovery for unfamiliar structured queries. Prefer native search-term, placement, and change-history tools for those exact questions.
 
-For an explicit request for stored Unit Economics or saved workbook facts, use the corresponding stored read tool and label the origin and freshness. For a shared Demo sample request, use `query_workspace_unit_economics`, `list_workspace_margins` and `list_workspace_goals`; label all seeded data as sample. Live source discovery is unsupported for shared sandbox samples. An unavailable real provider remains unavailable; sample data cannot substitute for that provider.
+For an explicit request for stored Unit Economics or saved workbook facts, use the corresponding stored read tool and label the origin and freshness. An unavailable provider remains unavailable; stored or sample data cannot substitute for it.
 
 Fetch the requested period and comparison period explicitly. Keep account IDs, currencies, time zones, attribution windows, and metric definitions visible where they change the interpretation. Purchases, leads, generic conversions, revenue, and provider-qualified metrics are distinct. Workspace presets guide emphasis; fetched data determines which metrics can be reported.
 
-Explain `data_state`, partial scope, capped scans, and pending reports truthfully. Poll a returned report handle within the tool's documented limits; stop on explicit throttling. An unavailable live source is an unavailable source, not permission to use stale warehouse data or scrape the provider UI.
+Explain `data_state`, partial scope, capped scans, and pending reports truthfully. Poll a returned report handle within the tool's documented limits; stop on explicit throttling. An unavailable live source is an unavailable source, not permission to use stale data or scrape the provider UI.
 
 Use returned rows and aggregates as evidence. Do not present partial scan totals as complete account totals. Keep the answer focused on the user's question and identify actionable findings without making provider changes.
