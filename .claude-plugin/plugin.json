@@ -11,7 +11,7 @@
   "repository": "https://github.com/gurinie/adynamite-claude-plugin",
   "license": "MIT",
   "keywords": ["marketing", "analytics", "advertising", "google-ads", "meta-ads", "shopify", "ga4"],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://adynamite.com/mcp",
   "supportUrl": "https://adynamite.com/support",
   "privacyPolicyUrl": "https://adynamite.com/privacy-policy",
