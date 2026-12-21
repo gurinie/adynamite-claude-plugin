@@ -1,0 +1,15 @@
+{
+  "name": "adynamite",
+  "description": "Adynamite plugins for Claude: marketing analytics and supervised campaign changes.",
+  "owner": {
+    "name": "Adynamite",
+    "url": "https://adynamite.com"
+  },
+  "plugins": [
+    {
+      "name": "adynamite",
+      "source": "./",
+      "description": "Analyze connected marketing data and prepare supervised campaign changes with Adynamite."
+    }
+  ]
+}

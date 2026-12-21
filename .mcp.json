@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "adynamite": {
+      "type": "http",
+      "url": "https://api.adynamite.com/api/v1/mcp/v2"
+    }
+  }
+}
