@@ -7,6 +7,10 @@ Resolve the requested workspace and provider resource through Adynamite discover
 
 Before preparation or editing, read `get_campaign_workflow` with `workflow="prepare"` or `workflow="edit"` for the selected operation. For campaign preparation, preserve the chosen objective, budgets, targeting, copy, media, and schedule. Ask for consequential missing choices. Use supported upload and preparation tools; new campaigns remain paused for provider review. Do not enable delivery as part of preparation.
 
+In Meta campaigns, one concept is one ad. Put the feed file (4:5 or 1:1) in `asset_id` and the vertical 9:16 file in `story_asset_id` of the same creative. Never create a separate ad or ad set for each format of the same concept. If a format is missing, ask for it. Read the notes that validation returns about duplicate or missing formats and resolve them with the manager before asking for approval.
+
+To check how creatives look in feed, Stories and Reels, read `get_campaign_workflow` with `workflow="check"` when the tool lists that option. Run this check after a paused build and before handing it to the manager. Report a placement as checked only when you have actually seen it.
+
 For a supported edit, fetch current state and call the tool in `execution_mode=validate`. Show the exact proposed change, its scope, delivery/budget consequences, warnings, and required acknowledgements. Request explicit approval before committing. A previous preview or general request to optimize is not approval to stop campaigns, increase spend, or change unrelated resources.
 
 Commit the approved payload using the returned `confirmation_token` and only acknowledgements the user actually supplied. Do not alter the payload after approval. If validation expires or the state changes, validate again and obtain approval for the new preview.
